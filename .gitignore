@@ -1,0 +1,7 @@
+# Игровые данные и скачанные/собранные бинарники не публикуются.
+cstrike/
+valve/
+*.dylib
+*.dylib.backup
+*.log
+.DS_Store
