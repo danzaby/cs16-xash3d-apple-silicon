@@ -1,0 +1,28 @@
+{
+  "platform": "macOS Apple Silicon (arm64)",
+  "xash3d_fwgs": {
+    "repository": "https://github.com/FWGS/xash3d-fwgs",
+    "commit": "af9108e3",
+    "build": 4156
+  },
+  "third_party_game_libraries": [
+    {
+      "path": "cstrike/cl_dlls/client_arm64.dylib",
+      "source_repository": "REPLACE_WITH_SOURCE_URL",
+      "source_commit": "REPLACE_WITH_COMMIT",
+      "sha256": "REPLACE_WITH_SHA256"
+    },
+    {
+      "path": "cstrike/cl_dlls/menu_arm64.dylib",
+      "source_repository": "REPLACE_WITH_SOURCE_URL",
+      "source_commit": "REPLACE_WITH_COMMIT",
+      "sha256": "REPLACE_WITH_SHA256"
+    },
+    {
+      "path": "cstrike/dlls/cs_arm64.dylib",
+      "source_repository": "REPLACE_WITH_SOURCE_URL",
+      "source_commit": "REPLACE_WITH_COMMIT",
+      "sha256": "REPLACE_WITH_SHA256"
+    }
+  ]
+}
